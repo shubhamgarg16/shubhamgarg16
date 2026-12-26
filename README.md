@@ -23,7 +23,7 @@
 ## What I'm working on right now
 
 - 🤖 Leading the **VeeFly** product — and building an AI suite to help creators generate, optimise, and distribute content
-- 🔗 Automating Nykaa affiliate link management across my YouTube channel (Python + Playwright + GitHub Actions)
+- 🔗 Automating Nykaa affiliate link management for YouTube creators (Claude Code skill + Python)
 - 📂 Documenting PM frameworks, PRDs, and growth models in this portfolio
 
 ---
@@ -32,7 +32,8 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [`nykaa-affiliate-automation`](https://github.com/shubhamgarg16/nykaa-affiliate-automation) | Fetches, updates, and logs Nykaa affiliate links across YouTube at scale | Python · Playwright · GitHub Actions |
+| [`product-head-agents`](https://github.com/shubhamgarg16/product-head-agents) | Ten AI agents and eight workflows for running product: metric RCAs, experiment readouts, retention, pricing, specs and planning | Claude Code plugin · Python |
+| [`nykaa-affiliate-automation`](https://github.com/shubhamgarg16/nykaa-affiliate-automation) | Turns products named in YouTube videos into working Nykaa affiliate links, with stock fallbacks and expiry checks | Python · Claude Code skill |
 | [`pm-artifacts`](https://github.com/shubhamgarg16/pm-artifacts) | PRD templates, growth frameworks, RICE models, and roadmap structures | Markdown |
 
 ---
