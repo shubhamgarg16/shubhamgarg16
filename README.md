@@ -24,7 +24,6 @@
 
 - 🤖 Leading the **VeeFly** product — and building an AI suite to help creators generate, optimise, and distribute content
 - 🔗 Automating Nykaa affiliate link management across my YouTube channel (Python + Playwright + GitHub Actions)
-- 📈 Building an ORB scalping algo for NSE/NFO on Zerodha's Kite API with retest logic and Telegram alerts
 - 📂 Documenting PM frameworks, PRDs, and growth models in this portfolio
 
 ---
@@ -34,7 +33,6 @@
 | Project | What it does | Stack |
 |---|---|---|
 | [`nykaa-affiliate-automation`](https://github.com/shubhamgarg16/nykaa-affiliate-automation) | Fetches, updates, and logs Nykaa affiliate links across YouTube at scale | Python · Playwright · GitHub Actions |
-| [`orb-trading-algo`](https://github.com/shubhamgarg16/orb-trading-algo) | ORB scalping system with retest state machine, anti-slippage logic, backtester | Python · Kite API · Telegram |
 | [`pm-artifacts`](https://github.com/shubhamgarg16/pm-artifacts) | PRD templates, growth frameworks, RICE models, and roadmap structures | Markdown |
 
 ---
