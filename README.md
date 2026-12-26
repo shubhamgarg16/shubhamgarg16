@@ -32,7 +32,7 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [`product-head-agents`](https://github.com/shubhamgarg16/product-head-agents) | Ten AI agents and eight workflows for running product: metric RCAs, experiment readouts, retention, pricing, specs and planning | Claude Code plugin · Python |
+| [`ProductOS`](https://github.com/shubhamgarg16/ProductOS) | Five AI agents and a copilot for product leaders: strategy, analytics, customer feedback, PRDs and competitors, with evidence behind every claim | FastAPI · LangGraph · Next.js · PostgreSQL · Claude |
 | [`nykaa-affiliate-automation`](https://github.com/shubhamgarg16/nykaa-affiliate-automation) | Turns products named in YouTube videos into working Nykaa affiliate links, with stock fallbacks and expiry checks | Python · Claude Code skill |
 | [`pm-artifacts`](https://github.com/shubhamgarg16/pm-artifacts) | PRD templates, growth frameworks, RICE models, and roadmap structures | Markdown |
 
